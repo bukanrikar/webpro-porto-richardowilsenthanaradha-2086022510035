@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project | porto101</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-user-astronaut"></i>portofolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">about</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="project.html">project</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">skills</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Proyek</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card project-card h-100 shadow-sm">
+                    <img src="https://picsum.photos/id/13/400/250" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">SI Perpustakaan</h5>
+                        <p class="card-text">Sistem manajemen perpustakaan berbasis web (PHP & MySQL).</p>
+                        <span class="badge bg-dark">PHP</span>
+                        <span class="badge bg-secondary">MySQL</span>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <button class="btn btn-sm btn-outline-dark" data-bs-toggle="modal" data-bs-target="#projModal1">Detail</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card project-card h-100 shadow-sm">
+                    <img src="https://picsum.photos/id/24/400/250" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">WeatherApp</h5>
+                        <p class="card-text">Aplikasi cuaca real-time dengan OpenWeatherMap API.</p>
+                        <span class="badge bg-dark">JS</span>
+                        <span class="badge bg-secondary">API</span>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <button class="btn btn-sm btn-outline-dark" data-bs-toggle="modal" data-bs-target="#projModal2">Detail</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card project-card h-100 shadow-sm">
+                    <img src="https://picsum.photos/id/26/400/250" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Portfolio Website</h5>
+                        <p class="card-text">Website ini sendiri, multi-page dengan Bootstrap & JS.</p>
+                        <span class="badge bg-dark">HTML/CSS</span>
+                        <span class="badge bg-secondary">Bootstrap</span>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <button class="btn btn-sm btn-outline-dark" data-bs-toggle="modal" data-bs-target="#projModal3">Detail</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detail -->
+    <div class="modal fade" id="projModal1" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5>SI Perpustakaan</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">Proyek tugas akhir basis data dengan 3 level user.</div></div></div>
+    </div>
+    <div class="modal fade" id="projModal2" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5>WeatherApp</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">Menggunakan fetch API, menampilkan cuaca 5 hari ke depan.</div></div></div>
+    </div>
+    <div class="modal fade" id="projModal3" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5>Portfolio Website</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">Dibangun dengan Bootstrap 5, validasi form, modal, progress bar.</div></div></div>
+    </div>
+
+    <footer class="text-center text-muted">
+        <div class="container">
+            <p>&copy; 2025 </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
